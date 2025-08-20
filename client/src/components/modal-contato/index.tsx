@@ -8,6 +8,7 @@ import { linkActionToCompany } from "@/services/actionCompany";
 export interface propspopup {
   nomedaong: string;
   nomeacao: string;
+  descricao?: string;
   emailong: string;
   numeroong: string;
   onEntrarContato: () => void; // fecha o modal
@@ -88,7 +89,7 @@ export default function Modalcontatos(props: propspopup) {
         companyId: MOCK_COMPANY_ID,
         // preencher campos requeridos pelo backend
         nome: props.nomeacao ?? "",
-        descricao: "", // ajuste se quiser uma descrição padrão
+        descricao: props.descricao ?? props.nomeacao ?? "",
         nomeOng: props.nomedaong ?? "",
         emailOng: props.emailong ?? "",
         telefoneOng: props.numeroong ?? "",

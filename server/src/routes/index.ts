@@ -6,8 +6,11 @@ import FileRouter from './documentRoutes';
 import DonationRouter from './donationRoutes';
 import CompanyRouter from './companyRoutes';
 import ActionCompanyRouter from './actionCompanyRoutes';
+
 const router = Router();
 
+
+router.use('/actioncompany', ActionCompanyRouter);
 router.use('/user', UserRouter);
 router.use('/auth', AuthRouter);
 router.use('/file', FileRouter);

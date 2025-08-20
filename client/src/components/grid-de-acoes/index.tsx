@@ -244,6 +244,7 @@ export default function GridAcoes({ searchText, odsFilters }: Props) {
       {modalAberto && acaoSelecionada && selectedActionId !== null && (
         <Modalcontatos
           nomeacao={acaoSelecionada.nomeacao}
+          descricao={acaoSelecionada.descricao} // <-- envia a descrição da ação
           nomedaong={acaoSelecionada.nomedaong}
           emailong={acaoSelecionada.emailong}
           numeroong={acaoSelecionada.numeroong}

@@ -12,7 +12,7 @@ export type LinkActionCompanyInput = {
   odsAcao?: number[];
 };
 
-const ACTION_COMPANY_ENDPOINT = "/actions";
+const ACTION_COMPANY_ENDPOINT = "/actioncompany";
 
 export async function linkActionToCompany(input: LinkActionCompanyInput) {
   const acaoId = Number(input.actionId);
